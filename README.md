@@ -102,11 +102,3 @@ More information on what constitutes the enviroment:
 | AutoPrefixer  | [https://autoprefixer.github.io/]        |
 
 <br />
-
-## License
-
-WTFPL
-
-_Free Software_, **Hell Yeah!**
-
-_Why dont you contribute?_
